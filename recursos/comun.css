@@ -108,3 +108,4 @@ html.static .feV{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){#stage svg *{animation-play-state:paused!important}}
 .filaT{position:absolute;left:40px;top:144px;width:995px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
 .filaT .tile{height:92px;padding:4px;font-size:16px}
+.hoyA{left:50px;top:98px;width:980px;font-family:Nunito;font-weight:800;font-size:19.5px;color:#fff;background:var(--tema);border-radius:16px;padding:7px 18px}
