@@ -159,7 +159,8 @@ function pintarTimer(){ const t = mmss(TM.resta), frac = TM.total ? TM.resta / T
   $("#tmMini").classList.toggle("fin", fin); $("#tmGrande").classList.toggle("fin", fin); }
 function fijar(seg){ clearInterval(TM.h); TM.h = null; TM.total = TM.resta = Math.max(1, Math.round(seg)); $("#tmM").value = Math.floor(TM.total / 60); $("#tmS").value = TM.total % 60; pintarTimer(); }
 function alternar(){ if (TM.h) { clearInterval(TM.h); TM.h = null; }
-  else { if (TM.resta <= 0) TM.resta = TM.total; TM.h = setInterval(() => { TM.resta--; if (TM.resta <= 0) { TM.resta = 0; clearInterval(TM.h); TM.h = null; SND.campana(); } pintarTimer(); }, 1000); }
+  else { if (TM.resta <= 0) TM.resta = TM.total; const fin = Date.now() + TM.resta * 1000;   // con la hora real: no se atrasa si la pestaña queda en segundo plano
+    TM.h = setInterval(() => { const r = Math.max(0, Math.round((fin - Date.now()) / 1000)); if (r === TM.resta) return; TM.resta = r; if (r <= 0) { clearInterval(TM.h); TM.h = null; SND.campana(); } pintarTimer(); }, 250); }
   pintarTimer(); }
 function reiniciarTimer(){ clearInterval(TM.h); TM.h = null; TM.resta = TM.total; pintarTimer(); }
 $("#tmBtn").addEventListener("click", e => { st(e); $("#tmPanel").classList.toggle("on"); });

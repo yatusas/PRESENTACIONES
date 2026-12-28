@@ -22,8 +22,8 @@ CONFIG.ticket = Object.fromEntries(CLASES.map((c, i) => [i + 1, c.ticket]));
       ${n > 1 ? `<div class="abs lecTabs a" style="--i:1">${c.lec.map(l => `<button class="btn">${l[1]}</button>`).join("")}</div>` : ""}
       <div class="abs card a lecX" style="--i:2;left:40px;top:${n > 1 ? 208 : 160}px;width:990px;height:${n > 1 ? 290 : 330}px"></div>
       <div class="reloj" data-min="10" style="left:40px;top:516px;width:990px"></div>`; });
-  todos(".claMeta", (s, k, c) => { Object.assign(s.dataset, { fondo: "contenido", panel: "61,623", habil: "", min: "5", t: `Clase ${k} · Metacognición`, pasos: "2" });
-    s.innerHTML = `<div class="cajaT izq" style="left:68px;top:73px;width:945px;height:52px"><b style="color:var(--granate);font-size:15px">Metacognición · Misión en 3 etapas · Clase ${k}: ${c.t}</b></div><div class="mision" data-r="${k}"></div>`; });
+  todos(".claMeta", (s, k, c) => { Object.assign(s.dataset, { fondo: "contenido", panel: "61,623", habil: "", min: c.mm || "5", t: `Clase ${c.num || k} · Metacognición`, pasos: "2" });
+    s.innerHTML = `<div class="cajaT izq" style="left:68px;top:73px;width:945px;height:52px"><b style="color:var(--granate);font-size:15px">Metacognición · Misión en 3 etapas · Clase ${c.num || k}: ${c.t}</b></div><div class="mision" data-r="${k}"></div>`; });
 }
 function prepararClases(){
   $$(".claRec").forEach(s => { RESET[s.id] = crearQuiz($(".claQ", s), CLASES[s.dataset.k - 1].rec, { v: "✔ Verdadero", f: "✘ Falso" }, "¿Verdadero o falso?"); });

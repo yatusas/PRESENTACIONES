@@ -1,0 +1,108 @@
+/* 10th · Clase 1 · La prueba 1: selva, oro y curvas de nivel */
+.slide[data-b="1"]{--tema:#0B6E4F;--tema2:#E7F5EE}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill='none' stroke-width='4' stroke-opacity='.17'%3E%3Cpath stroke='%230B6E4F' d='M1050 60q-46 40 -30 96t30 92M1050 24q-84 62 -58 142t58 118M700 684q24 -54 96 -38t130 6t124 -46M760 684q28 -26 76 -14t96 -2t118 -30'/%3E%3Cpath stroke='%23C98A00' d='M1050 96q-18 22 -8 54t8 58M640 684q26 -84 130 -66t150 6t130 -66'/%3E%3C/g%3E%3C/svg%3E")}
+.ira{animation:ira 1.7s ease-in-out infinite alternate}@keyframes ira{to{translate:var(--dx) var(--dy)}}
+/* situación */
+#s-situacion .esc{top:62px;height:322px}
+#s-situacion .esc p{font-size:17px;line-height:1.33}
+#s-situacion .pregs{top:392px;width:560px;font-size:17.5px;line-height:1.32}
+#s-situacion .pregs>b{font-size:20px}
+#s-situacion .pregs div{margin-top:7px}
+#s-situacion .reto{left:620px;top:396px;width:416px;height:246px;font-size:19px;line-height:1.38}
+.te{font-style:normal;font-family:Nunito;font-weight:800;color:#fff;background:var(--c);border-radius:12px;padding:1px 11px;margin-right:4px}
+/* ruta de los 90 minutos */
+.ruta90{position:absolute;left:40px;top:386px;width:990px}
+.ruta90>b{display:block;text-align:center;font-family:Nunito;font-size:23px;color:var(--granate);margin-bottom:8px}
+.ruta90>div{display:flex;gap:6px}
+.ruta90 span{height:104px;border-radius:18px;background:var(--c);color:#fff;font-family:Nunito;font-weight:800;font-size:18px;line-height:1.15;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 6px}
+.ruta90 i{font-style:normal;font-size:36px;line-height:1.1}
+/* cuadernillos */
+.ene{top:148px;width:485px;height:332px;text-align:center}
+.ene h3{font-family:Nunito;font-weight:800;font-size:26px;color:var(--c)}
+.ene svg{width:100%;height:176px;display:block;margin:2px 0 4px}
+.ene p{font-size:20px;line-height:1.3}
+.suma{position:absolute;left:40px;top:502px;width:990px;display:flex;align-items:center;justify-content:center;gap:18px}
+.suma span{flex:1;height:124px;border:4px solid var(--c);border-radius:24px;background:color-mix(in srgb,var(--c) 9%,#fff);color:var(--c);font-family:Nunito;font-weight:800;font-size:26px;line-height:1.2;display:flex;align-items:center;justify-content:center;text-align:center}
+.suma .ll{background:var(--c);color:#fff}
+.suma i{font-style:normal;font-family:Nunito;font-weight:800;font-size:48px;color:#555}
+/* escalera */
+.oeF{left:58px;top:158px;width:600px;font-size:21px;background:#6D2E50}
+#oeN{transition:transform .8s cubic-bezier(.4,0,.2,1)}
+#oeS [data-k]{transition:opacity .45s}
+#oeS [data-k]:not(.on){opacity:.16}
+/* términos */
+.teB{position:absolute;left:40px;width:570px;border:3px solid var(--c);border-radius:20px;background:color-mix(in srgb,var(--c) 7%,#fff);padding:9px 14px;transition:opacity .4s}
+.teB:not(.on){opacity:.25}
+.teB h4{font-family:Nunito;font-weight:800;font-size:19px;color:var(--c);margin-bottom:8px}
+.teB div{display:flex;flex-wrap:wrap;gap:9px}
+.teB button{font-family:Nunito;font-weight:800;font-size:20px;border:3px solid var(--c);background:#fff;color:var(--c);border-radius:20px;padding:6px 15px;cursor:pointer;transition:scale .15s,background .2s}
+.teB button:hover{scale:1.06}
+.teB button.visto{background:color-mix(in srgb,var(--c) 22%,#fff)}
+.teB button.sel{background:var(--c);color:#fff}
+.teC{left:630px;top:148px;width:405px;height:482px;display:flex;flex-direction:column;justify-content:center;gap:16px;text-align:center;transition:border-color .3s}
+.teC h3{font-family:Nunito;font-weight:800;font-size:37px;line-height:1.1;color:var(--c)}
+.teC h3 small{display:block;font-size:19px;color:#666;margin-bottom:6px}
+.teC p{font-size:22px;line-height:1.35;border-radius:18px;padding:14px;background:#E8F5E9;border:3px solid #2E7D32}
+.teC p b{display:block;font-family:Nunito;font-size:19px;color:#2E7D32;margin-bottom:3px}
+.teC p.no{background:#FFEBEE;border-color:#C62828}.teC p.no b{color:#C62828}
+.teC p.q0{background:#FFF6D6;border-color:#F9A825}
+#s-jT .qE{min-height:190px;font-size:36px}
+#s-jT .qOps button{font-size:22px}
+#s-jT .qR{font-size:21px}
+#s-af1 .consigna li{font-size:25px;margin:20px 0}
+#s-af1 .actTxt{font-size:21px!important}
+#s-af1 .consigna{top:176px!important}
+#s-af1 .mini{font-size:24px}
+/* anatomía */
+.anP{left:40px;top:146px;width:990px;min-height:126px;border-radius:22px;background:#F6F7F8;border:3px solid #CFD8DC;padding:14px 26px;font-size:28px;line-height:1.6;text-align:center;font-family:Nunito;font-weight:700}
+.anP span{border-radius:10px;padding:2px 6px;transition:background .4s,color .4s}
+.anP span.on{color:#fff;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.anP [data-k="1"].on{background:#7B1FA2}.anP [data-k="2"].on{background:#0B6E4F}.anP [data-k="3"].on{background:#1565C0}.anP [data-k="4"].on{background:#A66A00}
+.anC{top:300px;width:238px;height:326px;text-align:center;padding:14px 13px}
+.anC>b{display:block;font-family:Nunito;font-size:26px;color:var(--c)}
+.anC small{display:inline-block;font-family:Nunito;font-weight:800;font-size:17px;color:#fff;background:var(--c);border-radius:14px;padding:3px 14px;margin:6px 0 12px}
+.anC p{font-size:18.5px;line-height:1.38}
+/* mismo tema, distinto término */
+#miT .tile{height:82px;font-size:21px}
+#miT .tile small{font-size:17px}
+.miQ{left:40px;top:240px;width:990px;height:98px;border-radius:20px;background:#F6F7F8;border:3px solid var(--c,#CFD8DC);display:flex;align-items:center;justify-content:center;text-align:center;font-family:Nunito;font-weight:700;font-size:23px;line-height:1.3;padding:0 24px}
+.miR{left:392px;top:352px;width:640px;height:278px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.miR>div{display:flex;gap:12px;align-items:center;background:color-mix(in srgb,var(--c) 9%,#fff);border-left:9px solid var(--c);border-radius:0 16px 16px 0;padding:9px 16px;font-size:20px;line-height:1.3;animation:sube .45s cubic-bezier(.2,1.3,.3,1) both;animation-delay:calc(var(--j)*.25s)}
+.miR b{font-family:Nunito;color:var(--c);white-space:nowrap}
+.miR>p{text-align:center;font-family:Nunito;font-weight:800;font-size:25px;line-height:1.35;color:#555}
+/* tiempo */
+.tiB{left:40px;top:192px;width:990px;display:flex;gap:12px;align-items:center;justify-content:center;font-size:21px}
+.tiB .btn{font-size:20px;padding:8px 22px}
+.tiR{left:540px;top:290px;width:490px;height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;font-size:22px;line-height:1.35}
+.tiR b{font-family:Nunito;font-size:40px;line-height:1.1;color:var(--tema)}
+#tiS .ag{transition:transform .9s cubic-bezier(.3,1.2,.4,1)}
+/* errores */
+.erC{--c:#C62828;width:320px;height:228px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#FFF8F8}
+.erC>b{font-family:Nunito;font-size:23px;line-height:1.2;color:#C62828}
+.erC p{font-size:19px;line-height:1.35;background:#E8F5E9;border:3px solid #2E7D32;border-radius:16px;padding:9px 12px;width:100%}
+/* convenciones */
+.cvC{position:absolute;width:322px;height:152px;perspective:900px;cursor:pointer;border:none;background:none;font-family:inherit}
+.cvC>span{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;transition:transform .6s cubic-bezier(.3,1.2,.4,1);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px 13px}
+.cvC .f{background:var(--tema);color:#fff;font-family:Nunito;font-weight:800;font-size:22px;line-height:1.2}
+.cvC .f b{font-size:50px;line-height:1.05}
+.cvC .d{background:#FFFBEF;border:3px solid #C98A00;transform:rotateY(180deg);font-size:17px;line-height:1.28;color:#222;gap:6px}
+.cvC .d b{color:#0B6E4F;font-weight:700}
+.cvC em{font-style:normal;font-family:Nunito;font-weight:800;color:#fff;background:var(--tema);border-radius:9px;padding:0 9px;margin-right:6px}
+.cvC.on .f{transform:rotateY(180deg)}.cvC.on .d{transform:rotateY(360deg)}
+/* prueba */
+#s-prueba .reloj .fila,#s-prueba .reloj [data-lmin]{display:none}
+#s-prueba .reloj .btn{font-size:18px;padding:8px 18px}
+.hitos{position:absolute;left:40px;top:524px;width:430px;display:flex;gap:12px;justify-content:center}
+.hitos span{font-family:Nunito;font-weight:800;font-size:18px;border:3px dashed #B0BEC5;color:#78909C;border-radius:18px;padding:5px 14px;background:#fff}
+.hitos span.on{border-style:solid;border-color:#C62828;background:#C62828;color:#fff;animation:late 1s 6}
+.pxC{position:absolute;left:510px;top:112px;width:525px;display:flex;gap:12px}
+.pxC div{flex:1;height:104px;border-radius:20px;background:var(--tema);color:#fff;font-family:Nunito;font-weight:800;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.pxC b{font-size:46px;line-height:1.05}
+.pxL{left:510px;top:236px;width:525px;height:180px;padding:12px 20px}
+.pxL>b{font-family:Nunito;font-size:23px;color:var(--c)}
+.pxL ul{padding-left:24px;margin-top:4px}
+.pxL li{font-size:20px;line-height:1.35;margin:6px 0}
+#s-cot1 .tablaCot td{padding:12px}
+#s-ref .refs p{font-size:17.5px;margin-bottom:12px}
+html.static .ira,html.static .miR>div,html.static .hitos span{animation:none!important}
+html.static #oeN,html.static .cvC>span,html.static #tiS .ag{transition:none!important}
