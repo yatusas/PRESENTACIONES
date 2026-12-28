@@ -1,0 +1,110 @@
+/* 9th · Tema 4 · Ácidos nucleicos: doble hélice y fichas de letras */
+.slide[data-b="1"]{--tema:#00796B;--tema2:#E0F2F1}
+.slide[data-b="2"]{--tema:#AD1457;--tema2:#FCE4EC}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill='none' stroke-width='7' stroke-opacity='.16' stroke-linecap='round'%3E%3Cpath stroke='%2300796B' d='M1040 96q18 26 0 52t0 52t0 52t0 52t0 52t0 52t0 52t0 52t0 52'/%3E%3Cpath stroke='%23AD1457' d='M1040 96q-18 26 0 52t0 52t0 52t0 52t0 52t0 52t0 52t0 52t0 52'/%3E%3Cpath stroke='%2300796B' d='M680 652q28 -34 56 0t56 0t56 0t56 0t56 0t56 0'/%3E%3Cpath stroke='%23AD1457' d='M680 652q28 34 56 0t56 0t56 0t56 0t56 0t56 0'/%3E%3C/g%3E%3C/svg%3E")}
+#s-proposito .tresP>div{font-size:21px}
+#s-proposito .prodP{font-size:20px}
+.gira{animation:gira 8s linear infinite}@keyframes gira{to{transform:translateY(-240px)}}
+.giraH{animation:giraH 8s linear infinite}@keyframes giraH{to{transform:translateX(-200px)}}
+.ira{animation:ira 1.7s ease-in-out infinite alternate}@keyframes ira{to{translate:var(--dx) var(--dy)}}
+.vibra{animation:vibra 1.2s ease-in-out infinite alternate}@keyframes vibra{to{opacity:.25}}
+/* tarjetas con escena */
+.ene{top:148px;width:485px;height:432px;text-align:center}
+.ene h3{font-family:Nunito;font-weight:800;font-size:27px;color:var(--c);margin-bottom:4px}
+.ene svg{width:100%;height:290px;display:block;margin-bottom:6px}
+.ene p{font-size:21px;line-height:1.3}
+.forma h3{line-height:1.15;min-height:62px;display:flex;align-items:center;justify-content:center;font-size:25px}
+/* hélice: lo que se resalta */
+#heS .lad,#heS .pel,#anS .c2,#anS .enF{transition:opacity .5s}
+#heS.l2 .pel,#heS.l3 .lad{opacity:.18}
+/* juego de la cadena */
+.bases{position:absolute;font-family:Nunito;background:var(--tema2);border-radius:22px;padding:18px 26px;height:478px}
+.bH{display:flex;justify-content:space-between;font-size:22px;margin-bottom:10px;color:var(--tema)}
+.bF{display:flex;align-items:center;gap:12px;margin:10px 0}
+.bF small{width:112px;font-size:20px;font-weight:800}
+.bF em{font-style:normal;font-size:23px;font-weight:800;width:34px;text-align:center}
+.bF div{display:flex;gap:12px}
+.bF i{font-style:normal;font-weight:800;font-size:38px;width:92px;height:72px;border-radius:14px;border:3px solid #B0BEC5;background:#fff;color:#90A4AE;display:flex;align-items:center;justify-content:center}
+.bF i.aqui{box-shadow:0 0 0 5px #FFD54F}
+.bP{display:flex;gap:12px;margin-left:170px;height:20px}
+.bP span{width:92px;display:flex;justify-content:center;gap:9px}
+.bP b{width:5px;height:20px;border-radius:3px;background:repeating-linear-gradient(#546E7A 0 4px,transparent 4px 8px)}
+.bO{display:flex;gap:16px;justify-content:center;margin:20px 0 10px}
+.bO button{font-family:Nunito;font-weight:800;font-size:36px;width:92px;height:70px;border-radius:16px;border:none;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.25)}
+.bO button:active{translate:0 3px}
+.bR{height:64px;font-size:21px;line-height:1.35;font-weight:700;text-align:center;display:flex;align-items:center;justify-content:center}
+.bases .qBar{margin-top:6px}
+/* simulador de porcentajes */
+.por{position:absolute;left:40px;top:192px;width:990px;height:440px}
+.tB{display:flex;gap:12px;align-items:center;justify-content:center;font-size:21px}
+.tB .btn{font-size:20px;padding:8px 22px}
+.por svg{position:absolute;left:0;top:62px}
+.poR{position:absolute;left:470px;top:62px;width:520px;height:370px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:130px 130px 1fr;gap:12px}
+.poR>div{border-radius:18px;color:#fff;font-family:Nunito;font-weight:800;font-size:21px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}
+.poR>div b{font-size:46px}
+.poR>p{grid-column:1/3;border:3px solid var(--tema);background:var(--tema2);border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:21px;line-height:1.35;padding:0 14px}
+/* tabla ADN / ARN */
+.t8{border-collapse:separate;border-spacing:8px;font-size:22px}
+.t8 th{color:#fff;font-family:Nunito;font-size:27px;border-radius:18px;padding:8px;width:400px}
+.t8 th:first-child{width:auto}
+.t8 th svg{height:58px;width:200px;display:block;margin:0 auto 2px}
+.t8 td{height:74px;border-radius:16px;text-align:center;background:var(--tema2);padding:4px 14px}
+.t8 td:first-child{font-family:Nunito;font-weight:800;background:#ECEFF1;color:#455A64}
+.t8 td:nth-child(2){background:#E0F2F1}
+.t8 td b{font-size:27px;color:var(--tema)}
+/* transcripción y traducción */
+#tcS [data-k],#tdS [data-k]{transition:opacity .45s,transform .45s cubic-bezier(.2,1.4,.3,1)}
+#tcS [data-k]:not(.on){opacity:0;transform:translateY(-34px)}
+#tdS [data-k]:not(.on){opacity:0;transform:translateY(40px)}
+#rib{transition:transform .8s cubic-bezier(.4,0,.2,1)}
+/* tabla del código genético */
+.cod{left:40px;top:142px;width:990px;border-collapse:separate;border-spacing:4px;table-layout:fixed;font-size:16px}
+.cod th{background:#6D2E50;color:#fff;font-family:Nunito;font-size:18px;border-radius:9px;height:28px;transition:background .3s}
+.cod th:first-child{width:76px}
+.cod tr:not(:first-child) th{font-size:28px}
+.cod td{background:#FAFAFA;border:2px solid #E0E0E0;border-radius:10px;padding:2px 6px;transition:background .3s,border-color .3s}
+.cod td button{display:flex;gap:10px;width:100%;font:inherit;font-size:16px;line-height:20.5px;border:none;background:none;border-radius:6px;cursor:pointer;padding:0 8px;text-align:left;color:#333;white-space:nowrap}
+.cod td button b{font-family:Nunito;letter-spacing:1px;width:44px;color:#6D2E50}
+.cod td button:hover{background:#FFF3C4}
+.cod .luz{background:#FFF1B8;border-color:#F9A825}
+.cod th.luz{background:#E65100}
+.cod td button.si{background:#2E7D32;color:#fff}.cod td button.si b{color:#fff}
+.cod td button.no{background:#FFCDD2}
+.codT{left:40px;top:556px;width:990px;height:74px;border-radius:18px;background:var(--tema2);border:3px solid var(--tema);display:flex;align-items:center;justify-content:center;text-align:center;font-size:21px;line-height:1.3;padding:0 18px}
+.codT b{color:var(--tema)}
+/* datos */
+.func b{line-height:1.15}
+/* fichas de ejercicios */
+.fic{top:112px;height:512px;padding:14px 20px;display:block}
+.fic h3{font-family:Nunito;font-weight:800;font-size:23px;line-height:1.2;color:var(--c);margin-bottom:8px}
+.fic>svg{display:block;width:100%;height:168px}
+.fic p{font-size:19px;line-height:1.4}
+.fic ul{list-style:none;padding:0;margin:14px 0 0;counter-reset:l}
+.fic li{counter-increment:l;font-size:21px;line-height:1.35;margin:12px 0;padding-left:34px;position:relative}
+.fic li::before{content:counter(l,lower-alpha) ")";position:absolute;left:4px;font-family:Nunito;font-weight:800;color:var(--c)}
+.cd{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:19px}
+.cd>b{font-family:Nunito;color:var(--c);white-space:nowrap}
+.cd.gr{justify-content:center;margin:30px 0 26px}
+.sq{display:inline-flex;gap:5px;align-items:center}
+.sq em{font-style:normal;font-family:Nunito;font-weight:800;font-size:20px;color:#546E7A;padding:0 4px}
+.sq i{font-style:normal;font-family:Nunito;font-weight:800;font-size:23px;min-width:36px;height:42px;border-radius:8px;border:2px solid #90A4AE;background:#F5F7F8;color:#37474F;display:flex;align-items:center;justify-content:center}
+.sq.tr{gap:14px}
+.sq.tr i{font-size:27px;letter-spacing:5px;padding:0 8px 0 13px;height:52px}
+.gr .sq.tr i{font-size:38px;height:82px;padding:0 14px 0 21px;border-radius:14px}
+.gr .sq.tr em{font-size:28px}
+.me{margin-top:16px}
+.me>b{width:250px;font-size:22px}
+.me .sq.tr i{font-size:32px;height:62px}
+#s-fi4 .fic li{font-size:24px;margin:15px 0}
+#s-fi4 .fic ul{margin-top:22px}
+.g18{margin:26px auto 24px;width:210px;height:170px;border-radius:26px;background:#F9A825;color:#3E2723;font-family:Nunito;font-weight:800;font-size:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}
+.g18 b{font-size:62px}
+.recu{text-align:center}
+#s-fi2 .fic li{font-size:25px;margin:20px 0}
+#s-fi2 .fic p{font-size:25px!important}
+#s-fi3 .fic p{font-size:26px!important}
+#s-ref .refs p{font-size:16.5px;margin-bottom:9px;line-height:1.42}
+#s-cot1b .tablaCot td{padding:10px 12px}
+#clA .zona{min-height:240px}
+html.static .gira,html.static .giraH,html.static .ira,html.static .vibra{animation:none!important}
+html.static #tcS *,html.static #tdS *,html.static #heS *{transition:none!important}
