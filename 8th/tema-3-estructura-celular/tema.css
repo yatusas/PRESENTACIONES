@@ -1,0 +1,111 @@
+/* Tema 3 · estilos propios */
+.slide[data-b="1"]{--tema:#00796B;--tema2:#E0F2F1}
+.slide[data-b="2"]{--tema:#C2410C;--tema2:#FFF0E6}
+.esc svg{height:165px}
+.esc p{font-size:15.5px;padding:8px 12px}
+/* propósito */
+.tresP{position:absolute;left:40px;top:172px;width:990px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tresP div{border:3px solid var(--c);border-radius:20px;background:color-mix(in srgb,var(--c) 8%,#fff);height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-family:Nunito;font-weight:800;font-size:22px;line-height:1.2;color:var(--c);text-align:center;padding:0 14px}
+.tresP svg{height:96px}
+.prodP{top:385px;width:485px;height:150px;display:flex;align-items:center;gap:18px;font-size:21px;line-height:1.35}
+.prodP span{font-size:66px}
+.prodP b{display:block;font-family:Nunito;font-size:27px;color:var(--c)}
+/* célula y partes en común */
+.baja{height:382px}
+.comun4{position:absolute;left:40px;top:546px;width:990px;display:flex;align-items:center;gap:12px;font-family:Nunito;font-weight:800;font-size:20px;color:var(--tema)}
+.comun4 i{flex:1;font-style:normal;background:var(--tema);color:#fff;border-radius:16px;padding:16px 4px;text-align:center}
+/* escala */
+.datoE{position:absolute;top:548px;height:82px;border-radius:18px;background:var(--tema2);border:3px solid var(--tema);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:18px;line-height:1.3;text-align:center}
+.datoE b{font-family:Nunito;font-size:25px;color:var(--tema)}
+/* partes que se iluminan */
+.chipsP{position:absolute;left:40px;top:144px;width:995px;display:grid;gap:7px}
+.chipsP .tile{height:52px;font-size:15.5px;padding:2px 4px;border-radius:13px}
+#celT .tile{height:43px;font-size:15.5px}
+.mapaP .pt{cursor:pointer;transition:opacity .35s}
+.mapaP.foco .pt{opacity:.2}
+.mapaP.foco .pt.on{opacity:1;filter:drop-shadow(0 0 5px #FFB300) drop-shadow(0 0 2px #FFB300)}
+.mapaP.foco .pt.on{animation:brinca .5s ease}
+@keyframes brinca{40%{translate:0 -6px}}
+.xP{position:absolute}
+.xP h3{font-family:Nunito;font-weight:800;font-size:28px;line-height:1.12;margin-bottom:10px}
+.xP .q{font-size:19.5px}
+.tiene{display:flex;gap:10px;animation:sube .45s .15s both}
+.tiene span{flex:1;border-radius:14px;padding:10px 6px;text-align:center;font-family:Nunito;font-weight:800;font-size:18px;line-height:1.2;background:#E8F5E9;color:#1B5E20;border:3px solid #43A047}
+.tiene span.no{background:#FAFAFA;color:#777;border-color:#BDBDBD}
+.tiene small{display:block;font-size:14px}
+.nomC{position:absolute;top:242px;text-align:center;font-family:Nunito;font-weight:800;font-size:21px}
+.colea{animation:colea 1.1s ease-in-out infinite alternate;transform-origin:470px 195px}@keyframes colea{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+/* formas */
+.fb{width:320px;height:232px;padding:8px 12px;text-align:center}
+.fb svg{width:290px;height:128px;display:block}
+.fb h3{font-family:Nunito;font-weight:800;font-size:24px;line-height:1.2;color:var(--c)}
+.fb p{font-size:18.5px;font-style:italic;margin-top:4px}
+/* enfermedad */
+.mult{animation:mult 3.4s ease-in-out infinite}@keyframes mult{0%,12%{opacity:0;scale:.4}35%,88%{opacity:1;scale:1}100%{opacity:0}}
+.toxi{animation:toxi 2.4s ease-in infinite}@keyframes toxi{0%{opacity:0;translate:0 0}25%{opacity:1}100%{opacity:0;translate:0 46px}}
+.entraB{animation:entraB 3.2s ease-in-out infinite}@keyframes entraB{0%{translate:-92px -34px;opacity:0}18%{opacity:1}70%,100%{translate:0 0;opacity:1}}
+.pregF{position:absolute;left:40px;top:560px;width:990px;text-align:center;font-family:Nunito;font-weight:800;font-size:23px;color:#5D4037;background:#FFF6D6;border:3px solid #F9A825;border-radius:18px;padding:12px}
+/* antibióticos */
+.ab{top:146px;width:320px;height:480px;text-align:center;padding:10px 14px}
+.ab h3{font-family:Nunito;font-weight:800;font-size:26px;color:var(--c)}
+.ab svg{width:286px;height:230px;display:block;margin:6px auto}
+.ab p{font-size:18.5px;line-height:1.36}
+.ab p.ve{margin-top:10px;font-family:Nunito;font-weight:800;font-size:19px;color:#fff;background:var(--c);border-radius:14px;padding:8px}
+.pica{animation:pica 1.2s ease-in-out infinite alternate}@keyframes pica{to{translate:0 8px}}
+.pica2{animation:pica2 1.2s ease-in-out infinite alternate}@keyframes pica2{to{translate:0 -8px}}
+/* resistencia */
+#rsS{position:absolute;left:40px;top:146px;border-radius:20px;border:3px solid var(--tema);background:#F1F8F6}
+#rsS .sen,#rsS .nue,#rsS .gotas,#rsS .x{transition:opacity .7s}
+#rsS .nue,#rsS .x,#rsS .gotas{opacity:0}
+#rsS.e2 .x,#rsS.e2 .gotas{opacity:1}
+#rsS.e2 .sen .cu{opacity:.25}
+#rsS.e3 .sen{opacity:0}#rsS.e3 .nue{opacity:1}
+.stat5{position:absolute;left:40px;top:552px;width:990px;text-align:center;background:#B71C1C;color:#fff;border-radius:18px;padding:18px 8px;font-size:18.5px;line-height:1.35}
+.stat5 b{font-family:Nunito;font-size:23px}
+.uso{top:150px;width:315px;height:440px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;font-size:23px;line-height:1.4}
+.uso span{font-size:92px;line-height:1.1}
+/* presentación oral */
+.or{top:150px;height:290px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:20px;line-height:1.38}
+.or em{font-style:normal;font-family:Nunito;font-weight:800;font-size:19px;background:var(--c);color:#fff;border-radius:20px;padding:4px 18px}
+.or b{font-family:Nunito;font-size:28px;color:var(--c)}
+.tips{position:absolute;left:40px;top:470px;width:990px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tips div{background:var(--tema2);border-radius:18px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-size:18.5px;line-height:1.3;padding:0 12px}
+.tips span{font-size:44px;line-height:1.1}
+/* tabla comparativa */
+.t8{border-collapse:separate;border-spacing:0 7px;font-size:20px}
+.t8 th{color:#fff;font-family:Nunito;font-size:25px;padding:4px 8px;height:66px}
+.t8 th svg{height:54px;vertical-align:middle;margin-right:12px}
+.t8 td{height:55px;padding:3px 16px;text-align:center;line-height:1.22;background:#E3F3F1;width:410px}
+.t8 td:last-child{background:#FFF0E6}
+.t8 td:first-child{font-family:Nunito;font-weight:800;font-size:19px;color:#444;background:none;width:170px;text-align:right;line-height:1.1}
+.t8 [data-p]:not(.ver){scale:1}
+#clCel .zona{min-height:270px}
+#clPar .zona{min-height:270px}
+/* organelas en equipo */
+#tok{transition:transform .9s cubic-bezier(.4,0,.2,1),opacity .4s}
+.est5{position:absolute;left:40px;top:432px;width:990px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.est5 div{border:3px solid var(--c);background:color-mix(in srgb,var(--c) 9%,#fff);border-radius:18px;height:124px;padding:8px 10px;text-align:center;font-size:17.5px;line-height:1.3;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.est5 b{font-family:Nunito;font-size:20px;color:var(--c)}
+.ener{position:absolute;left:40px;top:572px;width:990px;text-align:center;font-family:Nunito;font-weight:800;font-size:21px;color:#fff;background:#D84315;border-radius:16px;padding:12px}
+/* evidencias */
+.ev{width:322px;height:242px;padding:7px 12px;font-size:16.5px;line-height:1.3}
+.ev h3{font-family:Nunito;font-weight:800;font-size:22px;color:var(--c);display:flex;align-items:center;gap:10px;margin-bottom:2px;height:36px}
+.ev h3 svg{width:42px;height:34px}
+.ev p{border-radius:12px;padding:4px 11px 5px;margin-top:6px;background:#E0F2F1}
+.ev p+p{background:#FFF0E6}
+.ev small{display:block;font-family:Nunito;font-weight:800;font-size:14px;color:#00695C}
+.ev p+p small{color:#C2410C}
+/* argumentar */
+.arg{top:150px;width:315px;height:440px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-size:20px;line-height:1.4}
+.arg span{font-size:72px;line-height:1.1}
+.arg h3{font-family:Nunito;font-weight:800;font-size:29px;color:var(--c)}
+.arg .ejA{background:color-mix(in srgb,var(--c) 11%,#fff);border-radius:16px;padding:12px;font-family:Nunito;font-weight:800;font-size:21px;line-height:1.3;width:100%}
+.lluvia{animation:lluvia 1s linear infinite}@keyframes lluvia{to{translate:-14px 42px}}
+.pasosT.chico{gap:10px}
+.pasosT.chico>div{font-size:18px;padding:11px 13px;min-height:100px}
+#mapaC .mapC{width:240px}
+#mapaC .mapC button{font-size:19.5px}
+#mapaC .mapC div{min-height:96px}
+.refs p{font-size:17.5px;margin-bottom:12px}
+html.static .colea,html.static .mult,html.static .toxi,html.static .entraB,html.static .pica,html.static .pica2,html.static .lluvia,html.static .mapaP .pt,html.static .tiene{animation:none!important}
+html.static #rsS *,html.static #tok{transition:none!important}

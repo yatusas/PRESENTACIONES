@@ -1,0 +1,16 @@
+/* Menú de clases, inicio, lectura y metacognición de cada clase (los arma clases.js) */
+.claP{left:40px;top:104px;width:990px;text-align:center;font-family:Nunito;font-weight:800;font-size:31px;color:var(--granate)}
+.claB{position:absolute;top:166px;height:440px;border:4px solid var(--c);border-radius:26px;background:linear-gradient(#fff 55%,color-mix(in srgb,var(--c) 16%,#fff));cursor:pointer;font-family:Nunito;color:#333;display:flex;flex-direction:column;align-items:center;gap:9px;padding:0 16px 16px;box-shadow:0 7px 0 color-mix(in srgb,var(--c) 45%,transparent);transition:translate .2s,background .2s}
+.claB:hover{translate:0 -6px}
+.claN{background:var(--c);color:#fff;font-weight:800;font-size:21px;padding:6px 26px;border-radius:0 0 18px 18px}
+.claI{font-size:66px;line-height:1.15}
+.claB b{font-weight:800;font-size:28px;line-height:1.15;color:var(--c);text-align:center}
+.claL{display:flex;flex-direction:column;gap:12px;font-size:21px;line-height:1.25;text-align:center;margin-top:8px}
+.claL i{font-style:normal}
+.claA{margin-top:auto;background:var(--c);color:#fff;font-weight:800;font-size:17.5px;line-height:1.25;border-radius:16px;padding:10px 12px;width:100%;text-align:center}
+.claF{left:40px;top:640px;width:990px;text-align:center;font-size:17px;color:#555}
+.claH{left:40px;width:990px;height:150px;display:flex;align-items:center;gap:28px;padding:0 34px;font-size:24px;line-height:1.35}
+.claH>span{font-size:62px;line-height:1.1;flex:none;width:84px;text-align:center}
+.claH div>b:first-child{display:block;font-family:Nunito;font-size:21px;color:var(--c);margin-bottom:4px}
+.claH b{color:var(--c)}
+.claRec{--tema:var(--granate);--tema2:#F7EEF2}

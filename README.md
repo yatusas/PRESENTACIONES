@@ -1,0 +1,8 @@
+# PRESENTACIONES
+
+Presentaciones interactivas de clase, por grado.
+
+- **8th**: [Tema 1 · Biomoléculas inorgánicas](https://yatusas.github.io/PRESENTACIONES/8th/tema-1-biomoleculas-inorganicas/), [Tema 2 · Biomoléculas orgánicas](https://yatusas.github.io/PRESENTACIONES/8th/tema-2-biomoleculas-organicas/), [Tema 3 · Estructura celular](https://yatusas.github.io/PRESENTACIONES/8th/tema-3-estructura-celular/)
+- **9th**: próximamente
+- **10th**: próximamente
+- **11th**: próximamente
