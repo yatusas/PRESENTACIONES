@@ -1,0 +1,121 @@
+/* 10th · Clase 3 · El trabajo interno: lomas, neblina y flor de amancaes */
+.slide[data-b="1"]{--tema:#B5471B;--tema2:#FBEDE6}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cpath fill='%239CCC65' fill-opacity='.2' d='M560 684q90 -70 190 -34q90 -74 176 -26q60 -44 124 -34v94z'/%3E%3Cpath fill='%233E7D1E' fill-opacity='.12' d='M700 684q120 -40 200 -14t150 -22v36z'/%3E%3Cg stroke='%234A6572' stroke-opacity='.11' stroke-width='11' stroke-linecap='round'%3E%3Cpath d='M930 24h90M960 46h80'/%3E%3C/g%3E%3C/svg%3E")}
+/* situación */
+#s-situacion .esc{top:62px;height:322px}
+#s-situacion .esc p{font-size:17px;line-height:1.33}
+#s-situacion .pregs{top:392px;width:560px;font-size:17.5px;line-height:1.32}
+#s-situacion .pregs>b{font-size:20px}
+#s-situacion .pregs div{margin-top:7px}
+#s-situacion .reto{left:620px;top:396px;width:416px;height:246px;font-size:19px;line-height:1.38}
+.te{font-style:normal;font-family:Nunito;font-weight:800;color:#fff;background:var(--c);border-radius:12px;padding:1px 11px;margin-right:4px}
+/* ruta de los 90 minutos */
+.ruta90{position:absolute;left:40px;top:386px;width:990px}
+.ruta90>b{display:block;text-align:center;font-family:Nunito;font-size:23px;color:var(--granate);margin-bottom:8px}
+.ruta90>div{display:flex;gap:6px}
+.ruta90 span{height:104px;border-radius:18px;background:var(--c);color:#fff;font-family:Nunito;font-weight:800;font-size:18px;line-height:1.15;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 6px}
+.ruta90 i{font-style:normal;font-size:36px;line-height:1.1}
+/* prueba */
+#s-prueba .reloj .fila,#s-prueba .reloj [data-lmin]{display:none}
+#s-prueba .reloj .btn{font-size:18px;padding:8px 18px}
+.hitos{position:absolute;left:40px;top:524px;width:430px;display:flex;gap:12px;justify-content:center}
+.hitos span{font-family:Nunito;font-weight:800;font-size:18px;border:3px dashed #B0BEC5;color:#78909C;border-radius:18px;padding:5px 14px;background:#fff}
+.hitos span.on{border-style:solid;border-color:#C62828;background:#C62828;color:#fff;animation:late 1s 6}
+.pxC{position:absolute;left:510px;top:112px;width:525px;display:flex;gap:12px}
+.pxC div{flex:1;height:104px;border-radius:20px;background:var(--tema);color:#fff;font-family:Nunito;font-weight:800;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.pxC b{font-size:46px;line-height:1.05}
+.pxL{left:510px;top:236px;width:525px;height:180px;padding:12px 20px}
+.pxL>b{font-family:Nunito;font-size:23px;color:var(--c)}
+.pxL ul{padding-left:24px;margin-top:4px}
+.pxL li{font-size:20px;line-height:1.35;margin:6px 0}
+
+.ruta90 span:last-child,.ruta90 span:first-child{font-size:16.5px}
+#s-situacion .pregs{font-size:17px;line-height:1.3}
+#s-situacion .reto{font-size:18.5px}
+/* qué es */
+.quL{left:40px;top:142px;width:990px;height:86px;border-radius:20px;background:var(--tema2);text-align:center;font-size:22px;line-height:1.35;padding:13px 30px}
+.quC{top:244px;width:238px;height:228px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:19px;line-height:1.25}
+.quC svg{height:104px}
+.quC b{font-family:Nunito;font-size:34px;line-height:1.05;color:var(--c)}
+.quN{left:40px;top:490px;width:990px;display:flex;gap:16px}
+.quN div{flex:1.25;height:138px;border-radius:18px;border:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,#fff);padding:11px 18px;font-size:18.5px;line-height:1.35}
+.quN div+div{flex:1}
+.quN b{display:block;font-family:Nunito;font-size:21px;color:var(--c);margin-bottom:3px}
+#crT .tile{font-size:18px}#crT .e{font-family:Nunito;font-weight:800;font-size:32px}
+#crX h3{line-height:1.12}
+/* niveles */
+#niT .tile{font-size:18.5px}#niT .e{font-family:Nunito;font-weight:800;font-size:32px}
+#niS>path:last-of-type,#niS>.flujo{opacity:0}#niS.ver>path:last-of-type,#niS.ver>.flujo{opacity:1}
+.niC{position:absolute;width:410px;min-height:150px;border:4px solid var(--c);border-radius:22px;background:#fff;padding:14px 20px;font-size:21px;line-height:1.4;text-align:center;box-shadow:0 6px 0 color-mix(in srgb,var(--c) 30%,transparent);animation:sube .45s cubic-bezier(.2,1.3,.3,1) both}
+.niC i{display:block;font-style:normal;font-family:Nunito;font-weight:800;font-size:22px;color:var(--c);margin-bottom:6px}
+.niC b{font-family:Nunito;font-weight:800;color:#fff;background:var(--c);border-radius:10px;padding:1px 10px}
+.niC.bajo{left:66px;top:424px}.niC.alto{left:590px;top:274px;animation-delay:.3s}
+.niC.centro{left:240px;top:326px;width:590px;font-size:24px;padding:22px 30px}
+/* pregunta centrada */
+.camP{left:40px;top:480px;width:990px;height:148px;border-radius:20px;border:3px solid #CFD8DC;background:#F6F7F8;text-align:center;font-family:Nunito;font-weight:700;font-size:24px;line-height:1.45;padding:12px 24px}
+.camP [data-k]{border-radius:10px;padding:2px 7px;transition:background .4s,color .4s,opacity .4s}
+.camP [data-k].on{color:#fff}
+.camP [data-k="4"].on{background:#3E7D1E}.camP [data-k="5"].on{background:#B5471B}.camP [data-k="6"].on{background:#4A6572}
+.camP p{margin-top:10px;display:flex;gap:14px;justify-content:center;font-size:18.5px;line-height:1.3}
+.camP p span{border-radius:16px!important;padding:3px 18px!important}.camP p span:not(.on){opacity:0}
+#s-tal .qE{min-height:158px;font-size:28px}
+#s-tal .qOps button{font-size:23px;padding:12px 30px}
+#s-tal .qR{font-size:20px;line-height:1.4;min-height:118px}
+/* tensiones */
+#esS [data-k],#esJ{transition:opacity .5s,transform .9s cubic-bezier(.3,1.2,.4,1)}
+#esS [data-k]:not(.on){opacity:.08}
+.esC{top:418px;width:320px;height:104px;text-align:center;font-size:19px;line-height:1.3;padding:9px 14px}
+.esC b{display:block;font-family:Nunito;font-size:22px;color:var(--c)}
+.esR{left:40px;top:536px;width:990px;border-radius:16px;background:#C62828;color:#fff;text-align:center;font-size:19.5px;padding:10px 14px}
+.esN{left:40px;top:588px;width:990px;border-radius:16px;background:#FFF6D6;border:3px solid #F9A825;text-align:center;font-size:19.5px;padding:6px 14px}
+/* datos */
+.daH{top:142px;width:400px;height:44px;border-radius:14px;background:var(--tema);color:#fff;font-family:Nunito;font-weight:800;font-size:23px;text-align:center;line-height:44px}
+.daV{left:40px;width:170px;height:176px;border-radius:14px;background:var(--tema2);text-align:center;font-size:18px;display:flex;flex-direction:column;justify-content:center}
+.daV b{font-family:Nunito;font-size:24px;color:var(--tema)}
+.daC{position:absolute;width:400px;height:176px;border:4px solid var(--c);border-radius:20px;background:color-mix(in srgb,var(--c) 9%,#fff);cursor:pointer;font-family:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:8px 16px;color:#222}
+.daC span{font-size:52px;line-height:1.1;transition:font-size .35s}
+.daC p{display:none;font-size:19px;line-height:1.35}
+.daC i{font-style:normal;font-family:Nunito;font-weight:800;font-size:18px;color:var(--c)}
+.daC.on span{font-size:32px}.daC.on p{display:block}.daC.on i{display:none}
+/* método repetible */
+.reB{position:absolute;left:506px;width:526px;height:64px;border:3px solid #3E7D1E;border-radius:18px;background:#fff;display:flex;align-items:center;gap:12px;text-align:left;font-family:inherit;font-size:18px;line-height:1.25;color:#222;padding:0 14px;cursor:pointer}
+.reB i{flex:none;font-style:normal;font-family:Nunito;font-weight:800;font-size:20px;width:36px;height:36px;border-radius:50%;border:3px solid #3E7D1E;color:#3E7D1E;display:flex;align-items:center;justify-content:center}
+.reB.on{background:#E6F2DB}.reB.on i{background:#3E7D1E;color:#fff}
+#reA,#reB2,#reN{transform-box:fill-box;transition:transform .7s cubic-bezier(.3,1.2,.4,1)}
+#reA,#reB2{transform-origin:center bottom}#reN{transform-origin:left center}
+.reL{left:40px;top:578px;width:990px;border-radius:16px;background:#FFF6D6;border:3px solid #F9A825;font-size:18px;line-height:1.3;text-align:center;padding:6px 16px}
+/* ficha */
+.fiH{left:40px;top:142px;width:470px;height:488px;background:#fff;border:3px solid #B0BEC5;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.14);padding:14px 18px}
+.fiH h3{font-family:Nunito;font-weight:800;font-size:23px;text-align:center;color:var(--tema);margin-bottom:10px}
+#fiG{display:flex;flex-direction:column;gap:9px}
+#fiG button{height:59px;border:3px solid var(--c);border-radius:14px;background:#fff;font-family:Nunito;font-weight:800;font-size:19px;color:#333;display:flex;align-items:center;gap:14px;text-align:left;padding:0 14px;cursor:pointer;line-height:1.15}
+#fiG i{flex:none;font-style:normal;width:38px;height:38px;border-radius:10px;background:var(--c);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center}
+#fiG button.on{background:var(--c);color:#fff}#fiG button.on i{background:#fff;color:var(--c)}
+#fiG button.ya{background:color-mix(in srgb,var(--c) 14%,#fff)}
+.fiX{left:535px;top:142px;width:495px;height:488px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px 30px}
+.fiX span{font-size:84px;line-height:1.1}
+.fiX small{font-family:Nunito;font-weight:800;font-size:18px;color:#fff;background:var(--c);border-radius:16px;padding:4px 20px}
+.fiX h3{font-family:Nunito;font-weight:800;font-size:31px;line-height:1.15;color:var(--c)}
+.fiX p{font-size:22px;line-height:1.4}
+/* actividad y prueba */
+#s-af1 .consigna li{font-size:24px;margin:19px 0}
+#s-af1 .actTxt{font-size:21px!important}
+#s-af1 .consigna{top:176px!important}
+#s-af1 .mini{font-size:24px}
+.hitos span{font-size:16.5px;padding:5px 11px}
+#faG{position:absolute;left:510px;top:228px;width:525px;display:flex;flex-direction:column;gap:7px}
+.faR{display:flex;align-items:center;gap:12px;height:52px;border-radius:15px;border:3px solid var(--c);background:#fff;padding:0 12px;font-size:19px}
+.faR i{font-style:normal;font-family:Nunito;font-weight:800;font-size:24px;width:56px;color:var(--c)}
+.faR b{font-family:Nunito;font-size:21px;color:var(--c);flex:1}
+.faR.on{background:var(--c);color:#fff}.faR.on i,.faR.on b{color:#fff}
+.faR.ya{opacity:.45!important}
+#s-prueba .pxL{top:472px;height:156px;padding:9px 18px}
+#s-prueba .pxL li{font-size:18.5px;margin:3px 0}
+#s-af1 .consigna li{font-size:23px}
+.pxC div{font-size:16.5px;text-align:center}
+.faR b{font-size:20px}
+#s-cot1 .tablaCot td{padding:9px 12px}
+#s-ref .refs p{font-size:17px;margin-bottom:11px}
+html.static .hitos span,html.static .niC{animation:none!important}
+#s-cam .forma svg{height:150px}#s-cam .forma h3{margin:2px 0}
+html.static .camP [data-k],html.static #esS [data-k],html.static #esJ,html.static #reA,html.static #reB2,html.static #reN{transition:none!important}
