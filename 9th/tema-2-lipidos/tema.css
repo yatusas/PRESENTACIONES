@@ -1,0 +1,91 @@
+/* 9th · Tema 2 · Lípidos: gotas de aceite sobre agua */
+.slide[data-b="1"]{--tema:#00838F;--tema2:#E0F5F6;--gota:%2300838F}
+.slide[data-b="2"]{--tema:#5D7A0B;--tema2:#F2F7DC}
+.slide[data-b="3"]{--tema:#6A1B9A;--tema2:#F5EAFB}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill='%23F9A825' fill-opacity='.09'%3E%3Ccircle cx='1000' cy='610' r='120'/%3E%3Ccircle cx='860' cy='668' r='58'/%3E%3Ccircle cx='1012' cy='440' r='34'/%3E%3Ccircle cx='30' cy='660' r='72'/%3E%3Ccircle cx='140' cy='676' r='26'/%3E%3Ccircle cx='12' cy='540' r='30'/%3E%3Ccircle cx='1020' cy='60' r='70'/%3E%3Ccircle cx='20' cy='40' r='46'/%3E%3C/g%3E%3C/svg%3E")}
+.prodP.tres{width:320px;height:150px;gap:12px;font-size:17.5px;padding:10px 14px}
+.prodP.tres span{font-size:50px}.prodP.tres b{font-size:22px;line-height:1.15}
+#s-proposito .tresP svg{height:84px}
+#s-proposito .tresP>div{font-size:18.5px;line-height:1.2}
+/* qué son */
+.cho{position:absolute;left:40px;top:142px;width:990px;display:flex;align-items:center;gap:10px;font-size:21px;line-height:1.32}
+.cho>b{flex:none;font-family:Nunito;font-size:32px;width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;background:#37474F}
+.cho>b:nth-child(2){background:#1E88E5}.cho>b.ch{background:#E53935;width:42px;height:42px;font-size:20px}
+.cho span{margin-left:12px}
+.tL{top:236px;width:232px;height:296px;text-align:center}
+.tL svg{width:200px;height:190px}
+.tL h3{font-family:Nunito;font-weight:800;font-size:27px;color:var(--c);margin-top:8px}
+/* agua y aceite */
+#agS .go{transition:transform 1.3s cubic-bezier(.4,0,.2,1)}
+#agS .capa{transition:opacity .9s}
+#agS .fr{transform-origin:215px 260px}
+#agS.e1 .fr{animation:agita .28s linear 5 alternate}@keyframes agita{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+#clPro .zona{min-height:250px;padding-top:66px}
+#clPro .zona::before{font-size:16.5px;line-height:1.2;padding:0 6px}
+#clCab .zona{min-height:250px}
+/* tarjetas con escena */
+.ene{top:148px;width:485px;height:380px;text-align:center}
+.ene h3{font-family:Nunito;font-weight:800;font-size:27px;color:var(--c);margin-bottom:4px}
+.ene svg{width:100%;height:184px;display:block;margin-bottom:10px}
+.ene p{font-size:20px;line-height:1.34}
+.ene.alto{height:432px}.ene.alto svg{height:248px}
+.ene p.ve{font-family:Nunito;font-weight:800;font-size:21px;color:#fff;background:var(--c);border-radius:14px;padding:7px;margin-top:8px}
+#s-lipasa .ene,#s-fluida .ene{height:470px;top:155px}#s-lipasa .ene svg,#s-fluida .ene svg{height:280px;margin-bottom:16px}#s-lipasa .ene p,#s-fluida .ene p{font-size:21.5px}
+/* punto de fusión */
+.fus{position:absolute;left:40px;top:180px;width:990px;height:450px}
+.fRes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fRes>div{height:330px;border:3px solid var(--c);border-radius:20px;background:color-mix(in srgb,var(--c) 7%,#fff);text-align:center;font-size:18px;padding:8px 10px}
+.fRes h3{font-family:Nunito;font-weight:800;font-size:23px;color:var(--c)}
+.fRes svg{width:260px;height:170px;display:block;margin:4px auto}
+.fRes em{display:inline-block;font-style:normal;font-family:Nunito;font-weight:800;font-size:22px;color:#fff;background:#546E7A;border-radius:16px;padding:4px 24px;margin-top:4px;transition:background .3s}
+.fRes .liq em{background:#0288D1}
+.fRes .so,.fRes .li{transition:opacity .6s}
+.fRes .li,.fRes .liq .so{opacity:0}.fRes .liq .li{opacity:1}
+.fTemp{position:absolute;left:0;top:352px;width:990px;height:84px;display:flex;align-items:center;gap:18px;background:var(--tema2);border-radius:20px;padding:0 20px}
+.fTemp .btn{font-size:19px;padding:9px 18px}
+.fTemp input{flex:1;height:34px;accent-color:#C62828;cursor:pointer}
+.fTemp b{font-family:Nunito;font-size:40px;width:150px;text-align:right;color:#C62828}
+/* trans */
+#trS .hh2{transition:opacity .6s,transform 1s}
+/* salud */
+.sal{top:148px;width:320px;height:482px;padding:8px 14px}
+.sal h3{font-family:Nunito;font-weight:800;font-size:25px;color:var(--c);text-align:center}
+.sal svg{width:100%;height:124px;display:block;margin:4px 0 8px}
+.sal p{font-size:18px;line-height:1.3;border-radius:14px;padding:7px 12px 9px;background:color-mix(in srgb,var(--c) 9%,#fff);height:136px}
+.sal p+p{margin-top:9px;background:#FFF6E0}
+.sal small{display:block;font-family:Nunito;font-weight:800;font-size:16px;color:var(--c)}
+/* cálculo */
+.cal4{position:absolute;left:40px;top:226px;width:990px;display:flex;align-items:center;justify-content:space-between}
+.cal4 div{width:256px;height:218px;border:4px solid var(--c);border-radius:26px;background:color-mix(in srgb,var(--c) 8%,#fff);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:21px}
+.cal4 b{font-family:Nunito;font-size:72px;line-height:1.05;color:var(--c)}
+.cal4 small{font-size:18px}
+.cal4 i{font-style:normal;font-family:Nunito;font-weight:800;font-size:29px;line-height:1.2;text-align:center;color:var(--tema)}
+/* etiqueta */
+.etq{position:absolute;left:60px;top:152px;width:380px;border:5px solid #111;background:#fff;font-size:22px}
+.etq h3{font-family:Nunito;font-weight:800;font-size:30px;text-align:center;background:#111;color:#fff;padding:4px}
+.etq div{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:2px solid #111;transition:background .3s}
+.etq div.on{background:#FFE082}
+.etq p{text-align:center;font-family:Nunito;font-weight:800;font-size:20px;padding:12px 8px;min-height:54px;color:#5D7A0B}
+/* enlace éster */
+.rx .mv{transition:transform .9s cubic-bezier(.4,0,.2,1),opacity .5s}
+.rx .oh,.rx .hh,.rx .hal,.rx .agua,.rx .enl{opacity:0}
+.rx .agua{transform:translate(410px,110px)}
+.rx.f .oh,.rx.f .hh,.rx.mk .hal,.rx.am .agua,.rx.al .agua,.rx.j .enl{opacity:1}
+.rx.al .agua{transform:translate(800px,120px)}
+.rx.j .aci{transform:translateX(-340px)}
+.rx.j .enl{transition-delay:.6s}
+.hal{animation:hal 1s ease-in-out infinite alternate}@keyframes hal{to{stroke-width:7}}
+/* triglicérido */
+#tgS .lle{transition:transform 1s cubic-bezier(.4,0,.2,1)}
+#tgS .lle:not(.on){transform:translateX(210px)}
+#tgS .une,#tgS .ga,#tgS .ohg,#tgS .hoo{transition:opacity .5s}
+#tgS .une,#tgS .ga{transition-delay:.7s}
+#tgS .fila:not(.on) .une,#tgS .fila:not(.on) .ga,#tgS .fila.on .ohg,#tgS .fila.on .hoo{opacity:0}
+/* bicapa */
+#biS .lip{transition:transform 1.7s cubic-bezier(.5,0,.2,1)}
+.vibra{animation:vibra 1.5s ease-in-out infinite alternate}@keyframes vibra{to{translate:7px 2px}}
+.muerde{animation:muerde .5s ease-in-out infinite alternate}@keyframes muerde{to{rotate:28deg}}
+.muerde2{animation:muerde2 .5s ease-in-out infinite alternate}@keyframes muerde2{to{rotate:-28deg}}
+.aleja{animation:aleja 2.6s ease-in-out infinite}@keyframes aleja{0%,20%{translate:0 0}70%,100%{translate:34px 0}}
+html.static .hal,html.static .vibra,html.static .muerde,html.static .muerde2,html.static .aleja,html.static #agS .fr{animation:none!important}
+html.static .rx .mv,html.static #agS *,html.static #tgS *,html.static #biS .lip,html.static .etq div,html.static #trS *,html.static .fRes *{transition:none!important}
