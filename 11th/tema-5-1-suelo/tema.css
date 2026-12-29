@@ -1,0 +1,85 @@
+/* 11th · Tema 5.1 · Suelo: capas de tierra (un color por clase) */
+.slide,.slide[data-b="1"]{--tema:#8D4A1C;--tema2:#FAF0E4}
+.slide[data-b="2"]{--tema:#00707F;--tema2:#E3F4F6}
+.slide[data-b="3"]{--tema:#3E7B1F;--tema2:#EEF6E6}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill-opacity='.2'%3E%3Cpath fill='%233E7B1F' d='M700 652q44 -12 88 0t88 0t88 0t88 0V684H700Z'/%3E%3Cpath fill='%23B5713A' d='M660 662q50 -10 100 0t100 0t100 0t100 0V684H660Z'/%3E%3Cpath fill='%235B2E10' d='M620 672q54 -8 108 0t108 0t108 0t108 0V684H620Z'/%3E%3C/g%3E%3C/svg%3E")}
+.ira{animation:ira 1.7s ease-in-out infinite alternate}@keyframes ira{to{translate:var(--dx) var(--dy)}}
+.viaja{animation:viaja var(--t,3s) linear infinite;animation-delay:var(--d,0s)}@keyframes viaja{0%{opacity:0;translate:0 0}14%,82%{opacity:1}100%{opacity:0;translate:var(--dx) var(--dy)}}
+.brinca{animation:brinca 2.4s linear infinite;animation-delay:var(--d,0s)}@keyframes brinca{0%{translate:0 0}12.5%{translate:35px -62px}25%{translate:70px 0}37.5%{translate:105px -54px}50%{translate:140px 0}62.5%{translate:175px -46px}75%{translate:210px 0}87.5%{translate:245px -38px}100%{translate:280px 0}}
+.rueda2{animation:rueda2 5s linear infinite}@keyframes rueda2{to{translate:200px 0}}
+.gira1{animation:gira1 5s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes gira1{to{rotate:360deg}}
+.traza{stroke-dasharray:100;animation:traza 1.8s ease-out both}@keyframes traza{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+html.static :is(.ira,.viaja,.brinca,.rueda2,.gira1,.traza){animation:none!important}
+.brilla{animation:brilla 1.1s ease-in-out infinite alternate}@keyframes brilla{to{opacity:.45}}
+html.static .brilla{animation:none!important}
+/* tarjetas con escena */
+.ene{top:146px;width:485px;height:432px;text-align:center}
+.ene h3{font-family:Nunito;font-weight:800;font-size:27px;color:var(--c);margin-bottom:4px}
+.ene svg{width:100%;height:290px;display:block;margin-bottom:6px}
+.ene p{font-size:21px;line-height:1.3}
+.ene.alt{height:480px}
+.ene.alt svg{height:250px}
+.lis{list-style:none;padding:0;margin:6px auto 0;display:inline-block;text-align:left}
+.lis li{font-size:21px;line-height:1.3;margin:7px 0;padding-left:26px;position:relative}
+.lis li::before{content:"";position:absolute;left:4px;top:.45em;width:11px;height:11px;border-radius:50%;background:var(--c)}
+#s-alm .lis li{margin:11px 0}
+.eta{height:398px}
+.eta svg{height:230px}
+.eta p{font-size:19.5px}
+/* objetivos */
+.obj{top:116px;width:322px;height:512px;padding:0;overflow:hidden}
+.obj h3{font-family:Nunito;font-weight:800;font-size:27px;color:#fff;background:var(--c);text-align:center;padding:10px;margin-bottom:8px}
+.obj>div{display:flex;gap:12px;align-items:center;font-size:18.5px;line-height:1.2;padding:0 14px;min-height:58px}
+.obj>div b{flex:none;width:62px;font-family:Nunito;font-size:20px;color:var(--c)}
+.obj:is([data-p="1"],[data-p="2"])>div{font-size:22px;min-height:96px}
+/* tabla de procesos */
+.t8{border-collapse:separate;border-spacing:8px;font-size:22px}
+.t8 th{color:#fff;background:var(--tema);font-family:Nunito;font-size:24px;border-radius:14px;padding:9px;width:33.3%}
+.t8 td{height:128px;border-radius:16px;text-align:center;background:var(--tema2);padding:6px 16px;line-height:1.3}
+.t8 td:first-child{font-family:Nunito;font-weight:800;font-size:22px}
+.t8 td svg{display:block;width:150px;height:84px;margin:0 auto 2px}
+/* mapa de horizontes */
+.jh{position:absolute;height:484px;background:var(--tema2);border-radius:22px}
+.jh>svg{position:absolute;left:20px;top:12px;width:440px;height:460px}
+.jh [data-h]{cursor:pointer}
+.jh [data-h]:hover path:first-child{filter:brightness(1.18)}
+.jhP{position:absolute;left:490px;top:16px;width:480px;display:flex;flex-direction:column;gap:14px;font-family:Nunito}
+.jhP .n{display:flex;justify-content:space-between;font-weight:800;font-size:20px;color:var(--tema)}
+.jhP .e{min-height:176px;background:#fff;border:4px solid var(--tema);border-radius:20px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:29px;line-height:1.25;padding:12px 22px}
+.jhP .r{min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:21px;line-height:1.35}
+.jhP .b{display:flex;gap:10px}
+.jhP .btn{font-size:18px;padding:8px 20px}
+/* barras: animales y carbono */
+#anT,#rsT{display:flex;align-items:center;justify-content:center;text-align:center;font-size:22px;line-height:1.3;background:var(--tema2);border-radius:16px;padding:0 16px}
+#anB,#rsB{position:absolute;left:40px;top:212px;width:990px;display:flex;flex-direction:column;gap:9px}
+.bar{display:grid;grid-template-columns:270px 1fr 150px;align-items:center;gap:12px;height:51px;font-family:Nunito;font-weight:800;font-size:20px}
+.bar span:first-child{text-align:right;line-height:1.1}
+.bar i{display:block;height:38px;border-radius:0 12px 12px 0;background:var(--c);width:0;transition:width .9s cubic-bezier(.2,.9,.3,1);min-width:3px}
+.bar.top span{color:var(--c)}
+#rsB .bar{height:58px;grid-template-columns:300px 1fr 180px;font-size:21px}
+#rsB .bar i{height:44px}
+#rsB .bar.oc{visibility:hidden}
+/* triángulo de textura */
+.txB{display:grid;grid-template-columns:92px 46px 1fr 46px;gap:10px;align-items:center;font-family:Nunito;font-weight:800;font-size:21px;margin-bottom:12px}
+.txB button{font:inherit;font-size:27px;line-height:1;width:46px;height:46px;border-radius:50%;border:3px solid var(--c);background:#fff;color:var(--c);cursor:pointer}
+.txB button:disabled{opacity:.3;cursor:default}
+.txB u{display:block;position:relative;height:42px;border-radius:12px;background:#ECEFF1;overflow:hidden;text-decoration:none}
+.txB u i{position:absolute;inset:0 auto 0 0;background:var(--c);transition:width .35s}
+.txB u em{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;color:#222;text-shadow:0 0 5px #fff,0 0 5px #fff,0 0 5px #fff}
+.txN{border:4px solid var(--tema);background:var(--tema2);border-radius:20px;min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;margin-top:18px;font-size:19px;line-height:1.3}
+.txN b{font-family:Nunito;font-size:28px;line-height:1.15;color:var(--tema)}
+.txM{min-height:86px;margin-top:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Nunito;font-weight:700;font-size:20px;line-height:1.3}
+#txS .pol{transition:fill-opacity .3s}
+/* otros ajustes */
+.explic h3{font-size:30px}
+.explic .q{font-size:22px;padding:13px 18px;margin-bottom:14px}
+.explic .q>b:first-child{font-size:19px;margin-bottom:2px}
+.btn:disabled{opacity:.35;cursor:default}
+.func b{line-height:1.15}
+#s-trans .filaT .tile{font-size:15.5px}
+#clE .zona,#clR .zona{min-height:220px}
+#s-cot3 .tablaCot td{padding:10px 12px;font-size:18px}
+#s-cot1 .tablaCot,#s-cot2 .tablaCot{font-size:23px!important}
+.consigna li{font-size:24px;line-height:1.75}
+.consigna .mini{font-size:23px}
+html.static .bar i{transition:none!important}

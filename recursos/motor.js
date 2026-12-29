@@ -48,7 +48,7 @@ document.body.insertAdjacentHTML("beforeend", `<div id="notas"></div><div id="cr
 <div id="ayuda">→ / Espacio siguiente · ← anterior · F pantalla completa · D lápiz · R temporizador · O índice · B negro${window.NOTAS ? " · N notas · T tiempo" : ""}</div>`);
 /* reloj de lectura: <div class="reloj" data-min="10"></div> (usa el mismo temporizador) */
 $$(".reloj").forEach(r => { r.innerHTML = `<div class="fila"><div class="relojT">5:00</div><div class="barra"><i class="relojB"></i></div></div>
-  <div class="ops">${[5, 10, 15].map(m => `<button class="btn" data-lmin="${m}">${m} min</button>`).join("")}<button class="btn relojOtro">⚙ Otro tiempo…</button><button class="btn lleno relojGo">▶ Iniciar</button><button class="btn reset relojReset">↺ Reiniciar</button></div>`; });
+  <div class="ops">${[...new Set([5, 10, 15, +r.dataset.min || 10])].map(m => `<button class="btn" data-lmin="${m}">${m} min</button>`).join("")}<button class="btn relojOtro">⚙ Otro tiempo…</button><button class="btn lleno relojGo">▶ Iniciar</button><button class="btn reset relojReset">↺ Reiniciar</button></div>`; });
 
 /* ---------- sonidos suaves (Web Audio, sin archivos) ---------- */
 let AC = null;
