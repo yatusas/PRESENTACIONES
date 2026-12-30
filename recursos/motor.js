@@ -202,6 +202,7 @@ $$(".formarG").forEach(b => { const s = b.closest(".slide"), g = $(".grupos", s)
   b.addEventListener("click", e => { st(e); const n = Math.max(1, CONFIG.numero_grupos), eq = Array.from({ length: n }, () => []);
     barajar(listaNombres()).forEach((x, i) => eq[i % n].push(x));
     g.innerHTML = eq.map((m, i) => `<div><b>Grupo ${i + 1}</b>${m.join(", ")}</div>`).join(""); g.classList.add("on"); SND.ok(); });
+  if (g.matches(".sobre")) g.addEventListener("click", e => { st(e); g.classList.remove("on"); SND.pop(); });   // tapan el reloj: se tocan para quitarlos
   g.limpiar = () => { g.classList.remove("on"); g.innerHTML = ""; }; });
 
 /* ---------- quiz de una respuesta: crearQuiz(caja, [[enunciado, claveCorrecta, explicación]], {clave: etiqueta}) ---------- */

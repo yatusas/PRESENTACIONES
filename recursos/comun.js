@@ -3,7 +3,7 @@
 document.querySelectorAll(".actF").forEach(s => { const n = s.dataset.n, a = ACT[n]; Object.assign(s.dataset, { fondo: "contenido", panel: "14,684", habil: "" });
   s.innerHTML = `<div class="abs actTxt a" style="left:50px;top:34px;width:980px;font-size:19.5px"><b>ACTIVIDAD FORMATIVA ${a.num || n}</b>: ${a.t}</div>${a.hoy ? `<div class="abs hoyA a" style="--i:1">✏️ ${a.hoy}</div>` : ""}
   <div class="abs consigna a" style="--i:1;left:50px;top:${a.hoy ? 154 : 140}px;width:980px;margin:0"><b class="mini">${a.ct || "Consigna (resuelve en tu cuaderno)"}</b><ul id="cons${n}">${a.c.map(x => `<li>${x}</li>`).join("")}</ul></div>
-  ${a.rel ? `<div class="reloj" data-min="${a.rel}" style="left:50px;top:500px;width:980px"></div>` : `<div class="abs grupos" style="left:50px;top:510px;width:980px"></div>`}
+  ${a.rel ? `<div class="reloj" data-min="${a.rel}" style="left:50px;top:500px;width:980px"></div>${a.ind ? "" : `<div class="abs grupos sobre" style="left:50px;top:496px;width:980px"></div>`}` : `<div class="abs grupos" style="left:50px;top:510px;width:980px"></div>`}
   <div class="barra-btn" style="left:50px;top:645px">${a.ind ? "" : `<button class="btn lleno formarG">👥 Formar grupos</button>`}${a.min ? `<button class="btn" data-tm="${a.min}">⏱ ${a.min} min: ${a.minT}</button>` : ""}<button class="btn reset" data-reset>↺ Reiniciar</button><span class="pista">Toca cada paso cuando lo terminen.</span></div>`; });
 
 document.querySelectorAll(".cotF").forEach(s => { const n = s.dataset.n, a = ACT[n]; Object.assign(s.dataset, { fondo: "contenido", panel: "14,684", habil: "", cab: "Lista de cotejo · Actividad formativa " + (a.num || n) + (a.cot ? ` (${a.cot})` : "") });

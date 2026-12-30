@@ -1,0 +1,34 @@
+/* 11th · Tema 6.2 · Cambio climático: franjas que van del hielo al calor (un color por clase). Las franjas son decorativas, no representan datos. */
+.slide,.slide[data-b="1"]{--tema:#00687A;--tema2:#E3F4F6}
+.slide[data-b="2"]{--tema:#BF2A45;--tema2:#FDECEF}
+.slide[data-b="3"]{--tema:#513A9A;--tema2:#F0EDFA}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg opacity='.32'%3E%3Cpath fill='%2308519C' d='M690 664h30v20h-30z'/%3E%3Cpath fill='%234292C6' d='M720 658h30v26h-30z'/%3E%3Cpath fill='%239ECAE1' d='M750 662h30v22h-30z'/%3E%3Cpath fill='%2374C0D8' d='M780 654h30v30h-30z'/%3E%3Cpath fill='%23C6DBEF' d='M810 658h30v26h-30z'/%3E%3Cpath fill='%23FCD5C5' d='M840 650h30v34h-30z'/%3E%3Cpath fill='%23FCAE91' d='M870 654h30v30h-30z'/%3E%3Cpath fill='%23FB8060' d='M900 644h30v40h-30z'/%3E%3Cpath fill='%23F05A48' d='M930 648h30v36h-30z'/%3E%3Cpath fill='%23D7303A' d='M960 638h30v46h-30z'/%3E%3Cpath fill='%23B3152B' d='M990 630h30v54h-30z'/%3E%3Cpath fill='%2380061E' d='M1020 622h30v62h-30z'/%3E%3C/g%3E%3C/svg%3E")}
+.obj>div,.obj:is([data-p="1"],[data-p="2"])>div{font-size:21.5px;min-height:128px}
+/* situación con tres preguntas largas */
+.esc{height:312px}
+.esc p{font-size:16.5px}
+.pregs{top:392px;width:485px}
+.pregs div{margin-top:6px}
+.reto{top:396px;height:232px}
+/* pestañas y tarjetas */
+#s-tc .filaT .tile{font-size:18px}
+#s-30 .forma svg{height:176px}
+#s-soc .filaT .tile{font-size:14.5px}
+#s-ch4 .bB{gap:9px;top:226px}
+#s-ch4 .bB .bar{height:58px}
+#s-ch4 .bB .bar i{height:44px}
+#s-prox .pas3>div{font-size:22px}
+#ocS{cursor:crosshair}
+#clT .zona{min-height:250px}
+#clT .zona::before{font-size:22px}
+#qzP .qOps button,#qzV .qOps button{font-size:19px}
+/* actividades */
+#s-af1 .consigna li,#s-af2 .consigna li,#s-af3 .consigna li{font-size:22px;line-height:1.4;margin:10px 0}
+#s-cot1 .tablaCot{font-size:18.5px!important}
+#s-cot1 .tablaCot td{padding:7px 12px;line-height:1.4}
+#s-cot2 .tablaCot,#s-cot3 .tablaCot{font-size:20.5px!important}
+#s-cot2 .tablaCot td,#s-cot3 .tablaCot td{padding:9px 12px;line-height:1.4}
+/* bolita de cada retroalimentación */
+.rueN{animation:rueN 1.9s ease-in-out infinite alternate}@keyframes rueN{0%{translate:-120px -44px}50%{translate:0 0}100%{translate:120px -44px}}
+.rueP{animation:rueP 3s cubic-bezier(.6,0,.9,.6) infinite}@keyframes rueP{0%,18%{translate:0 0;opacity:1}85%{translate:170px 140px;opacity:1}100%{translate:210px 148px;opacity:0}}
+html.static :is(.rueN,.rueP){animation:none!important}
