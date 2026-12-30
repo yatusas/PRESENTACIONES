@@ -1,0 +1,41 @@
+/* 11th · Tema 6.3 · Mitigación y adaptación: molinos de viento sobre el mar (un color por objetivo) */
+.slide,.slide[data-b="1"]{--tema:#35478C;--tema2:#ECEFFA}
+.slide[data-b="2"]{--tema:#A85400;--tema2:#FEF3E4}
+.slide[data-b="3"]{--tema:#1B7F5C;--tema2:#E5F5EE}
+.slide[data-b="4"]{--tema:#A8326E;--tema2:#FCEDF5}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg opacity='.3'%3E%3Cg stroke='%23607D8B' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M860 668V636M860 636l0 -16M860 636l14 8M860 636l-14 8M930 668V626M930 626l0 -20M930 626l17 10M930 626l-17 10M1000 668V632M1000 632l0 -18M1000 632l16 9M1000 632l-16 9'/%3E%3C/g%3E%3Cpath fill='%2335A7D8' d='M700 672q22 -10 44 0t44 0t44 0t44 0t44 0t44 0t44 0t44 0V684H700Z'/%3E%3C/g%3E%3C/svg%3E")}
+/* objetivos */
+.obj4 .obj>div{min-height:176px}
+.obj4 .obj>div b{font-size:36px;line-height:1.1}
+/* situación con tres preguntas largas */
+.esc{height:312px}
+.esc p{font-size:16.5px}
+.pregs{top:392px;width:485px}
+.pregs div{margin-top:6px}
+.reto{top:396px;height:232px}
+/* marco teórico */
+#s-acu .filaT .tile{font-size:16.5px}
+#s-des .forma svg,#s-tres .forma svg{height:172px}
+#s-sis .bB{gap:6px;top:222px}
+#s-sis .bB .bar{height:52px;grid-template-columns:300px 1fr 90px;font-size:20px}
+#s-sis .bB .bar i{height:40px}
+#geS .gz{cursor:pointer}
+#geS .gz .num{transition:scale .3s;transform-box:fill-box;transform-origin:center}
+#geS .gz.on .num{scale:1.35}
+#geS .gz.on .num circle{fill:#A8326E}
+#s-raz .volF b{font-size:22px}
+#s-raz .volF span{font-size:52px}
+/* tres respuestas en la costa */
+.costaB{position:absolute;left:40px;top:252px;width:995px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.costaB .card{position:relative;height:376px;padding:0;overflow:hidden;text-align:center}
+.costaB h3{font-family:Nunito;font-weight:800;font-size:23px;color:#fff;background:var(--c);padding:7px}
+.costaB svg{display:block;width:100%;height:202px}
+.costaB p{height:122px;display:flex;align-items:center;justify-content:center;font-size:20.5px;line-height:1.3;padding:4px 18px}
+.sube2{animation:sube2 2.6s ease-in-out infinite alternate}@keyframes sube2{from{translate:0 14px}to{translate:0 0}}
+html.static .sube2{animation:none!important}
+#clM .zona{min-height:250px}
+#clM .zona::before{font-size:22px}
+/* actividad */
+#s-af1 .consigna li{font-size:21px;line-height:1.35;margin:9px 0}
+#s-cot1 .tablaCot{font-size:20px!important}
+#s-cot1 .tablaCot td{padding:9px 12px;line-height:1.4}
