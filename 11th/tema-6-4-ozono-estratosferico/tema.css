@@ -1,0 +1,28 @@
+/* 11th · Tema 6.4 · Ozono estratosférico: rayos ultravioleta contra un escudo curvo (violeta y verde ozono) */
+.slide,.slide[data-b="1"]{--tema:#7A1FA2;--tema2:#F6EAFB}
+.slide[data-b="2"]{--tema:#00756B;--tema2:#E2F5F2}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill='none' opacity='.28'%3E%3Cpath d='M640 684Q850 600 1050 640' stroke='%2300A896' stroke-width='16'/%3E%3Cpath d='M730 684Q890 640 1050 668' stroke='%2342A5F5' stroke-width='10'/%3E%3Cpath d='M1040 540l-10 14 14 6-10 14 14 6-10 14 M985 556l-9 13 13 5-9 13 13 5' stroke='%239C27B0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E")}
+/* objetivos en dos columnas (4 y 5 líneas) */
+.obj2 .obj{width:485px}
+.obj2 .obj>div{min-height:0;padding-top:9px;padding-bottom:9px}
+.obj2 .obj>div b{font-size:22px}
+/* situación con tres preguntas largas */
+.esc{height:312px}
+.esc p{font-size:16.5px}
+.pregs{top:392px;width:485px}
+.pregs div{margin-top:6px}
+.reto{top:396px;height:238px;font-size:18px!important}
+/* espectro */
+#esS .gz{cursor:pointer;transition:opacity .3s,translate .3s}
+#esS.sel .gz:not(.on){opacity:.32}
+#esS .gz.on{translate:0 -8px}
+.pulso{animation:pulso 1.6s ease-in-out infinite}@keyframes pulso{50%{opacity:.35}}
+html.static .pulso{animation:none!important}
+#s-sal .volF b{font-size:23px}
+#s-sal .volF span{font-size:52px}
+#s-sao .forma svg{height:160px}
+#s-mon .filaT .tile{font-size:15.5px}
+/* actividad y cotejo */
+.actF .consigna li{font-size:21px;line-height:1.35;margin:9px 0}
+.cotF .tablaCot{font-size:21px!important}
+.cotF .tablaCot td{padding:11px 12px;line-height:1.4}
