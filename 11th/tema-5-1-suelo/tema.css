@@ -83,3 +83,4 @@ html.static .brilla{animation:none!important}
 .consigna li{font-size:24px;line-height:1.75}
 .consigna .mini{font-size:23px}
 html.static .bar i{transition:none!important}
+#tmGrande .bar,.mBars .bar{display:block}

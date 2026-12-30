@@ -1,0 +1,30 @@
+/* 11th · Tema 6.1 · Introducción a la atmósfera: líneas de viento y colores del cielo (un color por objetivo) */
+.slide,.slide[data-b="1"]{--tema:#0A6EBD;--tema2:#E6F3FC}
+.slide[data-b="2"]{--tema:#C2480A;--tema2:#FEF0E6}
+.slide[data-b="3"]{--tema:#3D3A8C;--tema2:#EEEDFA}
+.slide[data-b="4"]{--tema:#00796B;--tema2:#E2F5F2}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill='none' stroke-opacity='.28' stroke-width='5' stroke-linecap='round'%3E%3Cpath stroke='%230A6EBD' d='M690 664h270q34 0 34 -24t-26 -22'/%3E%3Cpath stroke='%23FF9A3C' d='M760 676h250q28 0 28 -20t-22 -18'/%3E%3C/g%3E%3C/svg%3E")}
+.ene .lis li{margin:6px 0;font-size:20.5px}
+.obj4 .obj>div{min-height:140px}
+.obj4 .obj>div b{font-size:34px;line-height:1.1}
+.pasosT>div{font-size:19.5px}
+/* capas: se tocan */
+#cpS .ly,#trS .cel{cursor:pointer}
+#cpS .ly rect{transition:opacity .4s}
+#cpS .nave{transition:transform 1.1s cubic-bezier(.4,0,.3,1)}
+#trS .cel{transition:opacity .4s}
+#cpX h3{font-size:30px}
+#trX{flex-direction:column;gap:3px;font-size:21px}
+#trX b.tt{font-family:Nunito;font-size:24px;color:var(--tema)}
+#s-inten .filaT .tile{font-size:18px}
+#s-af1 .consigna li{font-size:22px;line-height:1.4;margin:12px 0}
+#s-cot1 .tablaCot{font-size:18.5px!important}
+#s-cot1 .tablaCot td{padding:7px 12px;line-height:1.4}
+.esc{height:312px}
+.esc p{font-size:16.5px}
+.pregs{top:392px;width:485px}
+.pregs div{margin-top:6px}
+.reto{top:396px;height:232px}
+#clC .zona{min-height:270px}
+#clC .zona::before{font-size:22px}
+html.static #cpS .nave{transition:none}
