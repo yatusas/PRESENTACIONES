@@ -1,0 +1,21 @@
+/* 11th · Tema 5.2 · Agricultura y alimentos: surcos de cultivo y colores de cosecha (un color por clase) */
+.slide,.slide[data-b="1"]{--tema:#9A5B00;--tema2:#FDF3DF}
+.slide[data-b="2"]{--tema:#2B7A33;--tema2:#EAF5E8}
+.slide[data-b="3"]{--tema:#B23A1E;--tema2:#FCEDE8}
+.slide[data-b="4"]{--tema:#6A2C8A;--tema2:#F5ECFA}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg fill='none' stroke-opacity='.3' stroke-width='5' stroke-linecap='round'%3E%3Cpath stroke='%23E0A526' d='M700 684q120 -52 350 -40'/%3E%3Cpath stroke='%232B7A33' d='M760 684q110 -36 290 -26'/%3E%3Cpath stroke='%23B23A1E' d='M830 684q80 -20 220 -12'/%3E%3C/g%3E%3C/svg%3E")}
+.eta .lis li{font-size:20px}
+.ene .lis li{margin:4px 0;font-size:20.5px}
+.ene.alt .lis li{margin:6px 0}
+#s-parad .ene svg{height:262px}
+#s-fert .ene.alt svg{height:220px}
+#s-na .forma svg{height:170px}
+#s-clas .forma svg{height:150px}
+#s-clas .forma .lis li{margin:6px 0}
+#s-tres .forma .lis li{margin:13px 0}
+#s-alt .filaT .tile,#s-estr .filaT .tile{font-size:14.5px}
+#s-cot1 .tablaCot,#s-cot2 .tablaCot,#s-cot3 .tablaCot,#s-cot4 .tablaCot{font-size:23px!important}
+#s-af1 .consigna li{font-size:22px;line-height:1.4;margin:14px 0}
+#s-jT .qOps button{font-size:19px}
+#s-prox .pas3>div{font-size:22px}
+#clC .zona{min-height:250px}
