@@ -1,0 +1,38 @@
+/* 10th · 1.2 Sistemas: malla de vidrio de Biósfera 2 (azul, naranja, violeta y verde; un color por clase) */
+.slide,.slide[data-b="1"]{--tema:#00629B;--tema2:#E4F2FA}
+.slide[data-b="2"]{--tema:#C2410C;--tema2:#FFF0E6}
+.slide[data-b="3"]{--tema:#6B3FA0;--tema2:#F3EDFA}
+.slide[data-b="4"]{--tema:#2F6F1F;--tema2:#EBF5E6}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg opacity='.3' stroke-width='3' stroke-linejoin='round'%3E%3Cpath fill='%23BFE3F5' stroke='%2300629B' d='M760 684l44 -50l44 50z'/%3E%3Cpath fill='%23FFD9C2' stroke='%23C2410C' d='M804 634h88l-44 50z'/%3E%3Cpath fill='%23E0D2F2' stroke='%236B3FA0' d='M848 684l44 -50l44 50z'/%3E%3Cpath fill='%23CFE8C5' stroke='%232F6F1F' d='M892 634h88l-44 50z'/%3E%3Cpath fill='%23BFE3F5' stroke='%2300629B' d='M936 684l44 -50l44 50z'/%3E%3Cpath fill='%23FFD9C2' stroke='%23C2410C' d='M892 634l44 -50l44 50z'/%3E%3Cpath fill='%23E0D2F2' stroke='%236B3FA0' d='M980 634l44 -50v100z'/%3E%3C/g%3E%3C/svg%3E")}
+/* situación y objetivos */
+.esc{height:312px}
+.esc p{font-size:16.5px}
+.pregs{top:396px;width:485px}
+.pregs div{margin-top:9px;font-size:19px}
+.reto{top:396px;height:232px}
+.obj4 .obj>div{min-height:104px;font-size:18px}
+.obj4 .obj:nth-child(n+3)>div{min-height:140px}
+/* marco teórico */
+.filaT .tile{font-size:18px}
+#s-pra .filaT .tile{font-size:18px}
+#clF .zona,#clP .zona{min-height:236px}
+#clF .zona::before,#clP .zona::before{font-size:22px}
+#qzE .qOps button,#qzV .qOps button{font-size:20px}
+#s-tt .ene{height:480px}
+#s-b2 .forma svg{height:180px}
+.fyL{position:absolute;width:485px;text-align:center;font-family:Nunito;font-weight:800;font-size:20px;color:#fff;background:var(--c);border-radius:14px;padding:9px}
+.gol{font-size:0}
+/* objetos que se balancean, caen o se tambalean */
+.mece,.vuelca,.palp{transform-box:fill-box;transform-origin:center bottom}
+.mece{animation:mece 2.6s ease-in-out infinite}@keyframes mece{0%,60%,100%{rotate:0deg}15%{rotate:24deg}30%{rotate:-15deg}45%{rotate:7deg}}
+.vuelca{animation:vuelca 3.4s ease-in infinite}@keyframes vuelca{0%,18%{rotate:0deg}42%,100%{rotate:84deg;translate:0 -42px}}
+.palp{animation:palp 2s ease-in-out infinite alternate}@keyframes palp{to{scale:1.05}}
+.crece{animation:crece 1.1s cubic-bezier(.2,1.2,.4,1) both;transform-box:fill-box;transform-origin:center bottom}@keyframes crece{from{scale:1 0}}
+html.static :is(.mece,.vuelca,.palp,.crece){animation:none!important}
+html.static .vuelca{rotate:84deg;translate:0 -42px}
+/* actividades */
+.actF .consigna li{font-size:23px;line-height:1.35;margin:9px 0}
+#s-cot1 .tablaCot{font-size:19px!important}
+#s-cot1 .tablaCot td{padding:8px 12px;line-height:1.4}
+#s-cot2 .tablaCot,#s-cot3 .tablaCot,#s-cot4 .tablaCot{font-size:20.5px!important}
+#s-cot2 .tablaCot td,#s-cot3 .tablaCot td,#s-cot4 .tablaCot td{padding:10px 12px;line-height:1.4}
