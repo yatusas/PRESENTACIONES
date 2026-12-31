@@ -1,0 +1,30 @@
+/* 10th · 0.0 Introducción a SAS: raíces de manglar y cangrejos (verde agua, coral, mostaza y ciruela) */
+.slide,.slide[data-b="1"]{--tema:#006D77;--tema2:#E3F4F4}
+.slide[data-b="2"]{--tema:#B8432F;--tema2:#FDEEEA}
+.slide[data-b="3"]{--tema:#7A5C00;--tema2:#FBF4DC}
+.slide[data-b="4"]{--tema:#7A2E6B;--tema2:#F8EBF5}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg opacity='.26'%3E%3Cpath d='M960 560V640M960 590Q910 596 900 684M960 590Q1010 596 1020 684M960 612Q936 618 930 684M960 612Q984 618 990 684' fill='none' stroke='%237A4B2A' stroke-width='7' stroke-linecap='round'/%3E%3Cellipse cx='936' cy='552' rx='34' ry='22' fill='%232E8B57'/%3E%3Cellipse cx='988' cy='550' rx='34' ry='22' fill='%232E8B57'/%3E%3Cellipse cx='962' cy='530' rx='34' ry='22' fill='%233DA56C'/%3E%3Cpath fill='%2383C5BE' d='M780 670q18 -9 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0V684H780Z'/%3E%3C/g%3E%3C/svg%3E")}
+/* situación y objetivos */
+.esc{height:312px}
+.esc p{font-size:17px}
+.pregs{top:396px;width:485px}
+.pregs div{margin-top:9px}
+.reto{top:396px;height:226px}
+.obj3 .obj{height:330px;top:170px}
+.obj3 .obj>div{flex-direction:column;justify-content:center;text-align:center;gap:10px;font-size:24px!important;min-height:250px!important;line-height:1.3}
+.obj3 .obj>div b{width:auto;font-size:66px;line-height:1.1}
+/* marco teórico */
+.filaT .tile{font-size:19px}
+#s-hab .filaT .tile{font-size:17px}
+#maS .gz,#diS .ch{cursor:pointer}
+#maS .gz{transition:scale .3s;transform-box:fill-box;transform-origin:center bottom}
+#maS .gz.on{scale:1.14}
+#maS .gz .halo{opacity:0;transition:opacity .3s}
+#maS .gz.on .halo{opacity:.3}
+.tiembla{animation:tiembla .5s ease-in-out infinite alternate}@keyframes tiembla{from{translate:-3px 0}to{translate:3px 0}}
+html.static .tiembla{animation:none!important}
+#s-cla .forma svg{height:172px}
+/* actividad */
+#s-af1 .consigna li{font-size:24px;line-height:1.35;margin:9px 0}
+#s-cot1 .tablaCot{font-size:21px!important}
+#s-cot1 .tablaCot td{padding:13px 14px;line-height:1.4}
