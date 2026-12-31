@@ -1,0 +1,81 @@
+/* 10th · 1.3 Sostenibilidad: anillos concéntricos, como la rosquilla (turquesa, frambuesa, índigo, terracota y verde; un color por clase) */
+.slide,.slide[data-b="1"]{--tema:#00796B;--tema2:#E0F2F0}
+.slide[data-b="2"]{--tema:#AD1457;--tema2:#FCE8F0}
+.slide[data-b="3"]{--tema:#303F9F;--tema2:#E9EBF8}
+.slide[data-b="4"]{--tema:#A14A00;--tema2:#FDEFE0}
+.slide[data-b="5"]{--tema:#4B7A1E;--tema2:#EEF5E5}
+.slide[data-b] .panel{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1050' height='684'%3E%3Cg opacity='.24' fill='none' stroke-width='13'%3E%3Cg id='a'%3E%3Ccircle cx='1050' cy='684' r='40' stroke='%2300796B'/%3E%3Ccircle cx='1050' cy='684' r='60' stroke='%23AD1457'/%3E%3Ccircle cx='1050' cy='684' r='80' stroke='%23303F9F'/%3E%3Ccircle cx='1050' cy='684' r='100' stroke='%23E07B1A'/%3E%3Ccircle cx='1050' cy='684' r='120' stroke='%234B7A1E'/%3E%3C/g%3E%3Ccircle cx='884' cy='684' r='16' stroke='%23E07B1A' stroke-width='9'/%3E%3Ccircle cx='846' cy='670' r='9' stroke='%2300796B' stroke-width='6'/%3E%3C/g%3E%3C/svg%3E")}
+/* situación, menú y objetivos de cinco clases */
+.esc{height:312px}
+.esc p{font-size:16.5px}
+.pregs{top:392px;width:485px}
+.pregs div{margin-top:7px;font-size:17.5px}
+.reto{top:396px;height:232px}
+.claMenu .claB{padding:0 9px 12px}
+.claMenu .claB b{font-size:21.5px}
+.claMenu .claN{font-size:19px;padding:5px 20px}
+.claMenu .claL{font-size:18px}
+.claMenu .claA{font-size:15.5px;padding:8px 6px}
+.obj5 .obj{width:190px}
+.obj5 .obj h3{font-size:22px;padding:8px}
+.obj5 .obj>div{font-size:16.5px;min-height:104px;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;padding:0 11px}
+.obj5 .obj>div b{width:auto;font-size:17px;line-height:1.15}
+#mapaC .mapC{width:190px}
+#mapaC .mapC:nth-child(1){left:38px!important}#mapaC .mapC:nth-child(2){left:238px!important}#mapaC .mapC:nth-child(3){left:438px!important}#mapaC .mapC:nth-child(4){left:638px!important}#mapaC .mapC:nth-child(5){left:838px!important}
+#mapaC .mapC button{font-size:17.5px;line-height:1.1;padding:0 6px}
+#mapaC .mapC div{font-size:16.5px;padding:8px}
+/* marco teórico */
+.filaT .tile{font-size:18px}
+#s-ins .filaT .tile{font-size:16.5px}
+.clasi .zona{min-height:236px}
+.clasi .zona::before{font-size:22px}
+#clC .zona{min-height:250px}
+#clC .chip{font-size:16.5px;padding:6px 13px}
+#rsB{gap:8px}#rsB .bar{height:48px}#rsB .bar i{height:36px}
+#rsB .bar,#rdB .bar,#agB .bar{grid-template-columns:330px 1fr 130px;font-size:20px}
+#rdB,#agB{gap:7px}#rdB .bar,#agB .bar{height:43px}#rdB .bar i,#agB .bar i{height:34px}
+#bsB{gap:10px}#bsB .bar{height:56px;grid-template-columns:360px 1fr 110px;font-size:20.5px}#bsB .bar i{height:44px}
+#s-lyg .ene{height:432px}
+#s-lyg .ene svg{height:225px}
+.ene.alt.lista{height:482px}
+.ene.alt.lista svg{height:190px}
+.ene.alt.lista .lis li{font-size:20.5px;margin:7px 0}
+#s-fom .forma svg,#s-mar .forma svg,#s-ret .forma svg{height:180px}
+#s-bal .forma svg{height:190px}
+#s-bal .forma .lis li{font-size:20px;margin:9px 0}
+.fyL{position:absolute;width:485px;text-align:center;font-family:Nunito;font-weight:800;font-size:20px;color:#fff;background:var(--c);border-radius:14px;padding:9px}
+/* los 17 ODS */
+#odG{grid-template-columns:repeat(6,1fr);gap:10px}
+#odG .vol{height:152px}
+#odG .volF,#odG .volD{border-radius:12px;padding:6px}
+#odG .volF{background:var(--c);color:var(--t,#fff)}
+#odG .volF span{font-size:50px}
+#odG .volF b{font-size:21px}
+#odG .volF small{display:none}
+#odG .volD{font-family:Nunito;font-weight:800;font-size:17px;line-height:1.2}
+#s-uso .volF small,#s-usl .volF small{font-size:16px}
+/* tarjetas de video */
+.cinB{position:absolute;top:150px;height:392px;border:4px solid var(--c);border-radius:22px;overflow:hidden;background:#fff;cursor:pointer;padding:0 0 10px;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:Nunito;box-shadow:0 7px 0 color-mix(in srgb,var(--c) 40%,transparent)}
+.cinB svg{display:block;width:100%;flex:1;min-height:0}
+#s-vid2 .cinB svg,#s-vid3 .cinB svg{flex:none;height:195px;margin-bottom:14px}
+#s-vid2 .cinB b,#s-vid3 .cinB b{font-size:25px;min-height:62px;display:flex;align-items:center}
+#s-vid2 .cinB small,#s-vid3 .cinB small{font-size:18px}
+.cinB b{font-size:22px;line-height:1.2;color:var(--c);padding:0 12px}
+.cinB small{font-size:16px;color:#555;padding:0 10px;line-height:1.25}
+.cinB .pla{transform-box:fill-box;transform-origin:center;transition:scale .2s}
+.cinB:hover .pla{scale:1.14}
+/* movimientos */
+.palp,.crece{transform-box:fill-box;transform-origin:center bottom}
+.palp{animation:palp 2s ease-in-out infinite alternate}@keyframes palp{to{scale:1.05}}
+.crece{animation:crece 1.1s cubic-bezier(.2,1.2,.4,1) both}@keyframes crece{from{scale:1 0}}
+.nada{animation:nada 5s ease-in-out infinite alternate;animation-delay:var(--d,0s)}@keyframes nada{to{translate:26px -7px}}
+.creceX{animation:creceX 1s ease-out both;transform-box:fill-box;transform-origin:left center}@keyframes creceX{from{scale:0 1}}
+html.static :is(.palp,.crece,.nada,.creceX){animation:none!important}
+/* actividades */
+.actF .consigna li{font-size:23px;line-height:1.35;margin:9px 0}
+#s-af1 .actTxt{font-size:18px!important;line-height:1.35}
+#s-af1 .consigna{top:152px!important}
+#s-af1 .consigna li{font-size:21.5px;margin:7px 0}
+#s-cot1 .tablaCot,#s-cot2 .tablaCot,#s-cot4 .tablaCot,#s-cot5 .tablaCot{font-size:19.5px!important}
+#s-cot2 .tablaCot td,#s-cot4 .tablaCot td{padding:9px 12px;line-height:1.35}
+#s-cot3 .tablaCot{font-size:22px!important}
